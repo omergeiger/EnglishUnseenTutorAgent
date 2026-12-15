@@ -1,0 +1,8 @@
+langgraph>=0.0.1
+langchain-anthropic>=0.1.0
+langchain-core>=0.1.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# Optional, only for --provider ollama (or: pip install -e ".[ollama]")
+# langchain-ollama>=0.2.0
